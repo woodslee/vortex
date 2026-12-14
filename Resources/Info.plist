@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleExecutable</key><string>Vortex</string>
+    <key>CFBundleIdentifier</key><string>studio.vortex.desktop</string>
+    <key>CFBundleName</key><string>Vortex</string>
+    <key>CFBundleDisplayName</key><string>Vortex</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>0.1.0</string>
+    <key>CFBundleVersion</key><string>1</string>
+    <key>CFBundleIconFile</key><string>AppIcon</string>
+    <key>LSMinimumSystemVersion</key><string>14.0</string>
+    <key>LSUIElement</key><true/>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSScreenCaptureUsageDescription</key>
+    <string>Vortex 需要读取桌面画面，才能实时呈现涡流或圆球布面特效。画面仅在本机处理，不会录制或上传。</string>
+</dict>
+</plist>
